@@ -1,0 +1,341 @@
+{
+  "model_name": "Hist Gradient Boosting",
+  "threshold": 0.5684878996235752,
+  "threshold_calibrated_risk": 0.07861218256695518,
+  "threshold_clinical": 0.6541689510391718,
+  "data": {
+    "source": "Kaggle Stroke Prediction dataset (fedesoriano)",
+    "n_patients": 5109,
+    "n_train": 4087,
+    "n_test": 1022,
+    "n_test_positives": 50,
+    "stroke_rate": 0.04873752201996477
+  },
+  "test_metrics": {
+    "threshold": 0.5684878996235752,
+    "roc_auc": 0.825679012345679,
+    "pr_auc": 0.21853523295211913,
+    "brier": 0.15807181565124612,
+    "recall_sensitivity": 0.78,
+    "specificity": 0.7818930041152263,
+    "precision_ppv": 0.1553784860557769,
+    "f1": 0.2591362126245847,
+    "f2": 0.43237250554323725,
+    "balanced_accuracy": 0.7809465020576132,
+    "accuracy": 0.7818003913894325,
+    "tp": 39,
+    "fp": 212,
+    "tn": 760,
+    "fn": 11,
+    "roc_auc_ci95": [
+      0.7612539462293172,
+      0.8835479339037006
+    ],
+    "pr_auc_ci95": [
+      0.1429541246522424,
+      0.3331310132761975
+    ],
+    "train_positive_rate": 0.04869097137264497,
+    "n_test": 1022,
+    "n_test_positives": 50,
+    "cv_pr_auc": 0.23647380115265276,
+    "brier_calibrated": 0.04222542838554799,
+    "calibration": "Platt (sigmoid) fit on out-of-fold training scores"
+  },
+  "clinical_metrics": {
+    "threshold": 0.6541689510391718,
+    "roc_auc": 0.8381995884773662,
+    "pr_auc": 0.2313065777013629,
+    "brier": 0.15771145827031993,
+    "recall_sensitivity": 0.66,
+    "specificity": 0.8549382716049383,
+    "precision_ppv": 0.1896551724137931,
+    "f1": 0.29464285714285715,
+    "f2": 0.4411764705882353,
+    "balanced_accuracy": 0.7574691358024692,
+    "accuracy": 0.8454011741682974,
+    "tp": 33,
+    "fp": 141,
+    "tn": 831,
+    "fn": 17,
+    "train_positive_rate": 0.04869097137264497,
+    "brier_calibrated": 0.04195424053859531
+  },
+  "benchmark": [
+    {
+      "model": "Hist Gradient Boosting (all features)",
+      "roc_auc": 0.825679012345679,
+      "roc_auc_ci_low": 0.7612539462293172,
+      "roc_auc_ci_high": 0.8835479339037006,
+      "pr_auc": 0.21853523295211913,
+      "pr_auc_ci_low": 0.1429541246522424,
+      "pr_auc_ci_high": 0.3331310132761975
+    },
+    {
+      "model": "Hist Gradient Boosting (clinical only)",
+      "roc_auc": 0.8381995884773662,
+      "roc_auc_ci_low": 0.7772789680023092,
+      "roc_auc_ci_high": 0.8913843285563486,
+      "pr_auc": 0.2313065777013629,
+      "pr_auc_ci_low": 0.15181255985746833,
+      "pr_auc_ci_high": 0.3493328586515395
+    },
+    {
+      "model": "Age alone",
+      "roc_auc": 0.8346604938271605,
+      "roc_auc_ci_low": 0.7752121265990463,
+      "roc_auc_ci_high": 0.887521855881443,
+      "pr_auc": 0.20870763408568652,
+      "pr_auc_ci_low": 0.1424000434458894,
+      "pr_auc_ci_high": 0.30639678976342277
+    },
+    {
+      "model": "Adapted CHA2DS2-VASc-style points (0-6)",
+      "roc_auc": 0.7762448559670783,
+      "roc_auc_ci_low": 0.7023486144421375,
+      "roc_auc_ci_high": 0.849718295645043,
+      "pr_auc": 0.19290246818777007,
+      "pr_auc_ci_low": 0.12241815714018423,
+      "pr_auc_ci_high": 0.30650364540413316
+    }
+  ],
+  "clinical_vs_all_cv": [
+    {
+      "model": "All features",
+      "cv_pr_auc_mean": 0.23647380115265276,
+      "cv_pr_auc_std": 0.023335322786206696,
+      "cv_roc_auc_mean": 0.8412734298113476,
+      "cv_roc_auc_std": 0.03216530519885147
+    },
+    {
+      "model": "Clinical features only",
+      "cv_pr_auc_mean": 0.2343599490980844,
+      "cv_pr_auc_std": 0.034962692694993205,
+      "cv_roc_auc_mean": 0.8426974469808661,
+      "cv_roc_auc_std": 0.03194043721042523
+    }
+  ],
+  "calibration": [
+    {
+      "method": "Raw score (class-weighted)",
+      "brier_score": 0.15807181565124612,
+      "mean_predicted_risk": 0.2882073852457472,
+      "observed_stroke_rate": 0.04892367906066536,
+      "roc_auc": 0.825679012345679
+    },
+    {
+      "method": "Platt / sigmoid (chosen)",
+      "brier_score": 0.04222542838554799,
+      "mean_predicted_risk": 0.04798827236206223,
+      "observed_stroke_rate": 0.04892367906066536,
+      "roc_auc": 0.825679012345679
+    },
+    {
+      "method": "Isotonic",
+      "brier_score": 0.04246928852559289,
+      "mean_predicted_risk": 0.047668820426873725,
+      "observed_stroke_rate": 0.04892367906066536,
+      "roc_auc": 0.8237345679012347
+    }
+  ],
+  "points_rules": [
+    [
+      "Age 65-74",
+      1
+    ],
+    [
+      "Age >= 75",
+      2
+    ],
+    [
+      "Female sex",
+      1
+    ],
+    [
+      "Hypertension",
+      1
+    ],
+    [
+      "Heart disease (proxy for heart failure / vascular disease)",
+      1
+    ],
+    [
+      "Average glucose >= 200 mg/dL (proxy for diabetes)",
+      1
+    ]
+  ],
+  "points_table": [
+    {
+      "points": 0,
+      "patients": 1148,
+      "strokes": 17,
+      "stroke_rate": 0.014808362369337979
+    },
+    {
+      "points": 1,
+      "patients": 1971,
+      "strokes": 46,
+      "stroke_rate": 0.023338406900050734
+    },
+    {
+      "points": 2,
+      "patients": 477,
+      "strokes": 46,
+      "stroke_rate": 0.09643605870020965
+    },
+    {
+      "points": 3,
+      "patients": 332,
+      "strokes": 60,
+      "stroke_rate": 0.18072289156626506
+    },
+    {
+      "points": 4,
+      "patients": 123,
+      "strokes": 23,
+      "stroke_rate": 0.18699186991869918
+    },
+    {
+      "points": 5,
+      "patients": 34,
+      "strokes": 7,
+      "stroke_rate": 0.20588235294117646
+    },
+    {
+      "points": 6,
+      "patients": 2,
+      "strokes": 0,
+      "stroke_rate": 0.0
+    }
+  ],
+  "coverage": [
+    {
+      "age_group": "0-18",
+      "hypertension": 0,
+      "heart_disease": 0,
+      "patients": 734,
+      "strokes": 1
+    },
+    {
+      "age_group": "0-18",
+      "hypertension": 1,
+      "heart_disease": 0,
+      "patients": 1,
+      "strokes": 0
+    },
+    {
+      "age_group": "19-40",
+      "hypertension": 0,
+      "heart_disease": 0,
+      "patients": 1024,
+      "strokes": 1
+    },
+    {
+      "age_group": "19-40",
+      "hypertension": 0,
+      "heart_disease": 1,
+      "patients": 2,
+      "strokes": 0
+    },
+    {
+      "age_group": "19-40",
+      "hypertension": 1,
+      "heart_disease": 0,
+      "patients": 34,
+      "strokes": 1
+    },
+    {
+      "age_group": "41-60",
+      "hypertension": 0,
+      "heart_disease": 0,
+      "patients": 1069,
+      "strokes": 41
+    },
+    {
+      "age_group": "41-60",
+      "hypertension": 0,
+      "heart_disease": 1,
+      "patients": 43,
+      "strokes": 4
+    },
+    {
+      "age_group": "41-60",
+      "hypertension": 1,
+      "heart_disease": 0,
+      "patients": 126,
+      "strokes": 11
+    },
+    {
+      "age_group": "41-60",
+      "hypertension": 1,
+      "heart_disease": 1,
+      "patients": 8,
+      "strokes": 1
+    },
+    {
+      "age_group": "61-80",
+      "hypertension": 0,
+      "heart_disease": 0,
+      "patients": 633,
+      "strokes": 66
+    },
+    {
+      "age_group": "61-80",
+      "hypertension": 0,
+      "heart_disease": 1,
+      "patients": 124,
+      "strokes": 19
+    },
+    {
+      "age_group": "61-80",
+      "hypertension": 1,
+      "heart_disease": 0,
+      "patients": 165,
+      "strokes": 30
+    },
+    {
+      "age_group": "61-80",
+      "hypertension": 1,
+      "heart_disease": 1,
+      "patients": 34,
+      "strokes": 8
+    },
+    {
+      "age_group": "80+",
+      "hypertension": 0,
+      "heart_disease": 0,
+      "patients": 57,
+      "strokes": 10
+    },
+    {
+      "age_group": "80+",
+      "hypertension": 0,
+      "heart_disease": 1,
+      "patients": 14,
+      "strokes": 3
+    },
+    {
+      "age_group": "80+",
+      "hypertension": 1,
+      "heart_disease": 0,
+      "patients": 12,
+      "strokes": 2
+    },
+    {
+      "age_group": "80+",
+      "hypertension": 1,
+      "heart_disease": 1,
+      "patients": 7,
+      "strokes": 1
+    }
+  ],
+  "monotonic_constraints": [
+    "age",
+    "age_band",
+    "avg_glucose_level",
+    "comorbidity_count",
+    "hypertension",
+    "heart_disease",
+    "glucose_high"
+  ]
+}
