@@ -1,0 +1,31 @@
+{
+  "threshold": 0.5684878996235752,
+  "roc_auc": 0.825679012345679,
+  "pr_auc": 0.21853523295211913,
+  "brier": 0.15807181565124612,
+  "recall_sensitivity": 0.78,
+  "specificity": 0.7818930041152263,
+  "precision_ppv": 0.1553784860557769,
+  "f1": 0.2591362126245847,
+  "f2": 0.43237250554323725,
+  "balanced_accuracy": 0.7809465020576132,
+  "accuracy": 0.7818003913894325,
+  "tp": 39,
+  "fp": 212,
+  "tn": 760,
+  "fn": 11,
+  "roc_auc_ci95": [
+    0.7612539462293172,
+    0.8835479339037006
+  ],
+  "pr_auc_ci95": [
+    0.1429541246522424,
+    0.3331310132761975
+  ],
+  "train_positive_rate": 0.04869097137264497,
+  "n_test": 1022,
+  "n_test_positives": 50,
+  "cv_pr_auc": 0.23647380115265276,
+  "brier_calibrated": 0.04222542838554799,
+  "calibration": "Platt (sigmoid) fit on out-of-fold training scores"
+}
